@@ -378,6 +378,7 @@ IndexTTS 的 `DISCLAIMER` 是现成的中文范本，明确禁止「合成政治
 | [LM Studio](https://lmstudio.ai) | 桌面客户端 | **闭源** | 最低 | ❌ |
 | [textgen](https://github.com/oobabooga/textgen) | 多后端桌面应用 | AGPL-3.0 | 中，有便携版 | ❌ |
 | [OpenRouter](https://openrouter.ai) | 模型聚合 API | 商业服务 | 低，注册拿 key | ❌ 界面英文 |
+| [LittleUsedBox (1API)](https://littleusedbox.com) | 模型聚合 API（含 abliterated/uncensored 权重，兼容 OpenAI/Anthropic） | 商业服务 | 低，加密货币 $5 起充（32 币种，免 KYC） | ❌ 界面英文 |
 
 **选型建议：**
 
